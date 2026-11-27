@@ -1,0 +1,42 @@
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0b0f17;
+  --bg-surface: #111827;
+  --bg-elevated: #172033;
+  --border-subtle: #232f46;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent-bull: #10b981;
+  --accent-bear: #ef4444;
+  --accent-warn: #f59e0b;
+  --accent-ai: #6366f1;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent-bull: #059669;
+  --accent-bear: #dc2626;
+  --accent-warn: #d97706;
+  --accent-ai: #4f46e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
